@@ -20,10 +20,8 @@ The app stores entries on your device and needs no account or internet access. E
 
 ## UI preview
 
-These Android screenshots show fictional entries. New installations start with empty workout and food histories.
+Screenshots show fictional entries. New installations start empty.
 
-<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/today.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/today.png" alt="Today" width="240"></a>
-<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/workout.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/workout.png" alt="Workout with a logged set" width="240"></a>
-<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/meal.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/meal.png" alt="Log food" width="240"></a>
-
-[View all nine screenshots](https://github.com/JanakVaria/SetAndPlate-Releases/tree/main/screenshots/v1.0.0).
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.1.0/calendar.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.1.0/calendar.png" alt="Workout calendar" width="240"></a>
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.1.0/progress.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.1.0/progress.png" alt="Pre- and post-workout weight" width="240"></a>
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.1.0/today.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.1.0/today.png" alt="Today" width="240"></a>
