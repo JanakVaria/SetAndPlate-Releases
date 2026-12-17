@@ -18,7 +18,19 @@ An offline workout and food log for Android 8.0 and later.
 
 The app stores entries on your device and needs no account or internet access. Each release includes the APK checksum in SHA256SUMS and the public signing certificate fingerprint in SIGNING-CERTIFICATE.txt.
 
-## UI preview
+## Add the widget
+
+Long-press your home screen, select **Widgets → Set & Plate → Quick Food**, then drag it into place. Tap **＋ Add food** to log a meal. Expand **More details** to edit the date, time, notes or shift.
+
+## Quick Food screenshots
+
+Home screen, quick entry and expanded details. Tap any image to enlarge it.
+
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.2.0/widget.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.2.0/widget.png" alt="Quick Food on the home screen" width="240"></a>
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.2.0/quick-entry.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.2.0/quick-entry.png" alt="Food name and quantity with the keyboard open" width="240"></a>
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.2.0/details.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.2.0/details.png" alt="Backdating a sample meal and editing its shift" width="240"></a>
+
+## App preview
 
 Screenshots show fictional entries. New installations start empty.
 
