@@ -17,3 +17,13 @@ An offline workout and food log for Android 8.0 and later.
 - Review your workout history and correct saved entries.
 
 The app stores entries on your device and needs no account or internet access. Each release includes the APK checksum in SHA256SUMS and the public signing certificate fingerprint in SIGNING-CERTIFICATE.txt.
+
+## UI preview
+
+These Android screenshots show fictional entries. New installations start with empty workout and food histories.
+
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/today.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/today.png" alt="Today" width="240"></a>
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/workout.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/workout.png" alt="Workout with a logged set" width="240"></a>
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/meal.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.0.0/meal.png" alt="Log food" width="240"></a>
+
+[View all nine screenshots](https://github.com/JanakVaria/SetAndPlate-Releases/tree/main/screenshots/v1.0.0).
