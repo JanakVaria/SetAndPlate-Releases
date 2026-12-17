@@ -18,6 +18,18 @@ An offline workout and food log for Android 8.0 and later.
 
 The app stores entries on your device and needs no account or internet access. Each release includes the APK checksum in SHA256SUMS and the public signing certificate fingerprint in SIGNING-CERTIFICATE.txt.
 
+Select multiple exercises in **Workout → Add exercise**. Check **Pair these exercises** when exactly two are selected to log them together.
+
+## Exercise picker screenshots
+
+Tap an image to view it at full size.
+
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.3.0/default.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.3.0/default.png" alt="Recently used exercises and the library" width="240"></a>
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.3.0/multi-select.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.3.0/multi-select.png" alt="Three selected exercises with the Back filter" width="240"></a>
+
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.3.0/search.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.3.0/search.png" alt="Search results with selections retained" width="240"></a>
+<a href="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.3.0/create.png"><img src="https://raw.githubusercontent.com/JanakVaria/SetAndPlate-Releases/main/screenshots/v1.3.0/create.png" alt="Custom strength exercise with per-dumbbell logging" width="240"></a>
+
 ## Add the widget
 
 Long-press your home screen, select **Widgets → Set & Plate → Quick Food**, then drag it into place. Tap **＋ Add food** to log a meal. Expand **More details** to edit the date, time, notes or shift.
